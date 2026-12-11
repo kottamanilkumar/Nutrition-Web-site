@@ -1,0 +1,348 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Veg-Nutrition - Fruit and vegetable powders. Pure nutrition, naturally.">
+    <title>Veg-Nutrition | Pure Nutrition Naturally</title>
+    <link rel="stylesheet" href="demo.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <a href="#home" class="logo">
+            <span class="logo-icon">🌿</span>
+            <span>
+                <strong>Veg-Nutrition</strong>
+                <small>Pure Nutrition... Naturally!</small>
+            </span>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+
+        <nav class="navbar" id="navbar">
+            <a href="#home">Home</a>
+            <a href="#products">Products</a>
+            <a href="#about">About</a>
+            <a href="#nutrition">Nutrition</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#contact">Contact</a>
+            <a class="nav-book" href="#booking">Book Now</a>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <span class="eyebrow">NATURAL FRUIT & VEGETABLE POWDERS</span>
+            <h1>Pure Nutrition.<br><span>Naturally!</span></h1>
+            <p>
+                Discover the goodness of fruit and vegetable powders.
+                Simple ingredients for your everyday food and drinks.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#products" class="btn btn-gold">Explore Products</a>
+                <a href="#about" class="btn btn-outline">Discover More</a>
+            </div>
+
+            <div class="hero-points">
+                <span>✦ Carefully selected ingredients</span>
+                <span>✦ Convenient powder form</span>
+                <span>✦ Multiple varieties</span>
+            </div>
+        </div>
+
+        <div class="hero-image">
+            <img src="images/hero-powder.jpg"
+                 alt="Fruit and vegetable powder product display">
+            <div class="hero-image-caption">
+                <strong>Veg-Nutrition</strong>
+                <span>Powdered goodness in every spoon</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section class="features">
+        <div class="feature">
+            <span>🌱</span>
+            <h3>Natural Ingredients</h3>
+            <p>Explore our range of fruit and vegetable powders.</p>
+        </div>
+        <div class="feature">
+            <span>🥣</span>
+            <h3>Easy to Use</h3>
+            <p>Convenient powder form for everyday recipes.</p>
+        </div>
+        <div class="feature">
+            <span>📦</span>
+            <h3>Multiple Choices</h3>
+            <p>Choose from a variety of powder products.</p>
+        </div>
+        <div class="feature">
+            <span>💬</span>
+            <h3>Easy Ordering</h3>
+            <p>Send your product enquiry directly on WhatsApp.</p>
+        </div>
+    </section>
+
+    <!-- PRODUCTS -->
+    <section class="section products-section" id="products">
+        <div class="section-heading">
+            <span class="eyebrow">OUR COLLECTION</span>
+            <h2>Explore Our <span>Powder Products</span></h2>
+            <p>Click any product to view its details and nutrition information.</p>
+        </div>
+
+        <div class="product-tools">
+            <input type="search" id="productSearch"
+                   placeholder="Search powder products...">
+
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="fruit">Fruit</button>
+                <button class="filter-btn" data-filter="vegetable">Vegetable</button>
+                <button class="filter-btn" data-filter="leaf">Leaf</button>
+            </div>
+        </div>
+
+        <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section about-section" id="about">
+        <div class="about-image">
+            <img src="images/powder-collection.jpg"
+                 alt="Collection of fruit and vegetable powders">
+        </div>
+
+        <div class="about-content">
+            <span class="eyebrow">ABOUT OUR BRAND</span>
+            <h2>Welcome to <span>Veg-Nutrition</span></h2>
+            <p>
+                Veg-Nutrition brings you a variety of fruit and vegetable
+                powders in a convenient form. Discover different ingredients
+                and explore new ways to use them in your everyday recipes.
+            </p>
+            <p>
+                Our product range includes fruit powders, vegetable powders
+                and leaf powders. Contact us for product details, availability
+                and ordering information.
+            </p>
+            <a href="#contact" class="btn btn-gold">Contact Us</a>
+        </div>
+    </section>
+
+    <!-- NUTRITION -->
+    <section class="section nutrition-section" id="nutrition">
+        <div class="section-heading">
+            <span class="eyebrow">KNOW YOUR PRODUCT</span>
+            <h2>Product <span>Nutrition Information</span></h2>
+            <p>
+                Nutrition information should be checked against each product's
+                verified label or laboratory report.
+            </p>
+        </div>
+
+        <div class="nutrition-grid">
+            <div class="nutrition-card">
+                <span class="nutrition-icon">🥕</span>
+                <h3>Carrot Powder</h3>
+                <p>Ask us for verified protein, fibre, vitamin and mineral values.</p>
+            </div>
+            <div class="nutrition-card">
+                <span class="nutrition-icon">🍎</span>
+                <h3>Apple Powder</h3>
+                <p>Ask us for verified ingredients and nutrition information.</p>
+            </div>
+            <div class="nutrition-card">
+                <span class="nutrition-icon">🌿</span>
+                <h3>Moringa Leaf Powder</h3>
+                <p>Ask us for verified protein, fibre, vitamin and mineral values.</p>
+            </div>
+            <div class="nutrition-card">
+                <span class="nutrition-icon">🧅</span>
+                <h3>Onion Powder</h3>
+                <p>Ask us for verified ingredients and nutrition information.</p>
+            </div>
+        </div>
+        <p class="nutrition-note">
+            Values vary by product and processing. Please refer to the
+            product label or verified laboratory analysis for exact figures.
+        </p>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="section gallery-section" id="gallery">
+        <div class="section-heading">
+            <span class="eyebrow">OUR PRODUCT GALLERY</span>
+            <h2>Powder <span>Gallery</span></h2>
+            <p>Explore our range of powdered ingredients.</p>
+        </div>
+
+        <div class="gallery-grid">
+            <img src="images/onion-powder.jpg" alt="Onion powder">
+            <img src="images/carrot-powder.jpg" alt="Carrot powder">
+            <img src="images/beetroot-powder.jpg" alt="Beetroot powder">
+            <img src="images/apple-powder.jpg" alt="Apple powder">
+            <img src="images/pineapple-powder.jpg" alt="Pineapple powder">
+            <img src="images/moringa-powder.jpg" alt="Moringa leaf powder">
+        </div>
+    </section>
+
+    <!-- BOOKING -->
+    <section class="section booking-section" id="booking">
+        <div class="booking-intro">
+            <span class="eyebrow">ORDER WITH US</span>
+            <h2>Book Your <span>Product</span></h2>
+            <p>
+                Select your product and quantity. Your order enquiry
+                will open in WhatsApp.
+            </p>
+            <div class="booking-highlight">
+                <strong>₹150</strong>
+                <span>Per 100g for listed products</span>
+            </div>
+        </div>
+
+        <form class="booking-form" id="bookingForm">
+            <label for="customerName">Your Name</label>
+            <input type="text" id="customerName"
+                   placeholder="Enter your name" required>
+
+            <label for="customerPhone">Mobile Number</label>
+            <input type="tel" id="customerPhone"
+                   placeholder="Enter your mobile number"
+                   pattern="[0-9]{10}" maxlength="10" required>
+
+            <label for="bookingProduct">Select Product</label>
+            <select id="bookingProduct" required>
+                <option value="">Choose a product</option>
+            </select>
+
+            <label for="quantity">Quantity (number of 100g packs)</label>
+            <input type="number" id="quantity" min="1" value="1" required>
+
+            <label for="customerMessage">Additional Message</label>
+            <textarea id="customerMessage"
+                      placeholder="Any additional requirements?"></textarea>
+
+            <div class="total-box">
+                <span>Estimated Total</span>
+                <strong id="totalPrice">₹150</strong>
+            </div>
+
+            <button type="submit" class="btn btn-gold full-btn">
+                Send Order Enquiry on WhatsApp
+            </button>
+            <small class="form-note">
+                This form sends an enquiry. Your order is confirmed only
+                after the business responds.
+            </small>
+        </form>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact-section" id="contact">
+        <div class="section-heading">
+            <span class="eyebrow">GET IN TOUCH</span>
+            <h2>Contact <span>Veg-Nutrition</span></h2>
+            <p>Contact us for product information and orders.</p>
+        </div>
+
+        <div class="contact-grid">
+            <div class="contact-card">
+                <span>📞</span>
+                <h3>Call Us</h3>
+                <a href="tel:9441442958">9441442958</a>
+            </div>
+
+            <div class="contact-card">
+                <span>💬</span>
+                <h3>WhatsApp</h3>
+                <a href="https://wa.me/919441442958" target="_blank">
+                    Chat with us
+                </a>
+            </div>
+
+            <div class="contact-card">
+                <span>📍</span>
+                <h3>Our Location</h3>
+                <p>Yamjal, Sagaring Road, LB Nagar, Hyderabad - 500070</p>
+            </div>
+
+            <div class="contact-card">
+                <span>📋</span>
+                <h3>FSSAI Number</h3>
+                <p>01564289665458</p>
+            </div>
+        </div>
+
+        <div class="social-links">
+            <a href="https://wa.me/919441442958" target="_blank">WhatsApp</a>
+            <a href="https://www.instagram.com/" target="_blank">Instagram</a>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <a href="#home" class="footer-logo">🌿 Veg-Nutrition</a>
+        <p>Pure Nutrition... Naturally!</p>
+        <p class="copyright">
+            © <span id="year"></span> Veg-Nutrition. All rights reserved.
+        </p>
+    </footer>
+
+    <!-- FLOATING WHATSAPP -->
+    <a class="whatsapp-float"
+       href="https://wa.me/919441442958"
+       target="_blank"
+       aria-label="Chat on WhatsApp">☏</a>
+
+    <!-- PRODUCT DETAILS POPUP -->
+    <div class="product-modal" id="productModal"
+         aria-hidden="true">
+        <div class="modal-content" role="dialog"
+             aria-modal="true" aria-labelledby="detailName">
+
+            <button class="close-modal" id="closeModal"
+                    aria-label="Close details">×</button>
+
+            <div class="modal-image">
+                <img id="detailImage" src="" alt="Product powder">
+            </div>
+
+            <div class="modal-info">
+                <span class="eyebrow">VEG-NUTRITION PRODUCT</span>
+                <h2 id="detailName"></h2>
+                <div class="detail-price" id="detailPrice"></div>
+
+                <p id="detailDescription"></p>
+
+                <h3>Product Information</h3>
+                <p><strong>Net Weight:</strong> <span id="detailWeight"></span></p>
+                <p><strong>Ingredients:</strong> <span id="detailIngredients"></span></p>
+
+                <h3>Nutrition Information</h3>
+                <p><strong>Protein:</strong> <span id="detailProtein"></span></p>
+                <p><strong>Fibre:</strong> <span id="detailFibre"></span></p>
+                <p><strong>Vitamins:</strong> <span id="detailVitamins"></span></p>
+                <p><strong>Minerals:</strong> <span id="detailMinerals"></span></p>
+
+                <p class="nutrition-note">
+                    Refer to the verified product label for exact nutrition values.
+                </p>
+
+                <button class="btn btn-gold full-btn" id="detailOrderButton">
+                    Order This Product on WhatsApp
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="demo.js"></script>
+</body>
+</html>
